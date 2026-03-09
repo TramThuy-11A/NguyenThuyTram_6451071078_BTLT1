@@ -1,0 +1,13 @@
+import 'dart:io';
+
+void main() {
+  print("MSSV: 6451071078");
+  stdout.write("Nhập một số: ");
+  int n = int.parse(stdin.readLineSync()!);
+
+  for (int i = 1; i <= n; i++) {
+    if (n % i == 0) {
+      print(i);
+    }
+  }
+}
